@@ -1,0 +1,24 @@
+@"
+# Database credentials
+db_config.php
+
+# Logs
+*.log
+email_log.txt
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Uploaded user files
+uploads/
+"@ | Set-Content .gitignore
+# Database dump
+psm.sql
