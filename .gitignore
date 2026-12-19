@@ -1,4 +1,4 @@
-@"
+@'
 # Database credentials
 db_config.php
 
@@ -11,14 +11,15 @@ email_log.txt
 .env.*
 !.env.example
 
+# Database dump
+psm.sql
+
+# Uploaded user files
+uploads/
+
 # Local and temporary files
 .DS_Store
 Thumbs.db
 *.tmp
 *.bak
-
-# Uploaded user files
-uploads/
-"@ | Set-Content .gitignore
-# Database dump
-psm.sql
+'@ | Set-Content -Encoding utf8 .gitignore
